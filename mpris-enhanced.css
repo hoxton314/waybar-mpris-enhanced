@@ -1,72 +1,119 @@
-/* Media Group Container */
-#group-enhanced-mpris {
-  background-color: #1e1e2e;
-  border-radius: 10px;
-  padding: 0 4px;
-  margin: 0 8px;
+/* ----- Outer group: transparent, collapses when all children hide -----
+ * The pill bg + border live on the child modules instead of the group,
+ * so when modules render the .custom-enhanced-mpris-hidden class the pill
+ * disappears entirely with no leftover empty rounded rectangle.
+ */
+#enhanced-mpris {
+  background-color: transparent;
+  padding: 0;
+  margin: 3px 4px 3px 32px;
 }
 
-/* Individual Button Styling */
-#custom-enhanced-mpris-prev-btn,
-#custom-enhanced-mpris-play-btn,
-#custom-enhanced-mpris-next-btn {
-  padding: 0 10px;
-  min-width: 20px;
-  color: #89b4fa;
-  transition: all 0.2s ease;
+#enhanced-mpris > widget,
+#enhanced-mpris > widget > * {
+  background-color: transparent;
 }
 
-/* Hover Effects for Buttons */
-#custom-enhanced-mpris-prev-btn:hover,
-#custom-enhanced-mpris-play-btn:hover,
-#custom-enhanced-mpris-next-btn:hover {
-  background-color: #313244;
-  color: #cdd6f4;
-  border-radius: 6px;
+#enhanced-mpris-controls > widget,
+#enhanced-mpris-controls > widget > * {
+  background-color: transparent;
 }
 
-/* Play/Pause Button */
-#custom-enhanced-mpris-play-btn {
+/* ----- Player badge: leftmost, fully bordered + left-rounded ----- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon:not(.custom-enhanced-mpris-hidden) {
+  padding: 4px 10px 4px 6px;
+  margin: 0;
+  background-color: #9ece6a;
+  color: #101014;
   font-size: 16px;
-  color: #a6e3a1;
-  /* border-right: 1px solid #313244; */
+  min-width: 16px;
+  border: 1px solid rgba(158, 206, 106, 0.16);
+  border-radius: 10px 0 0 10px;
 }
 
-#custom-enhanced-mpris-play-btn.paused {
-  color: #f9e2af;
+#enhanced-mpris #custom-enhanced-mpris-player-icon.paused {
+  opacity: 0.75;
 }
 
-/* Previous Button */
-#custom-enhanced-mpris-prev-btn {
-  border-left: 1px solid #313244;
-  font-size: 20px;
-  margin-top: -1px;
+/* ----- Middle modules: shared pill wash + top/bottom border ----- */
+#custom-enhanced-mpris-info:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(158, 206, 106, 0.07);
+  border-top: 1px solid rgba(158, 206, 106, 0.16);
+  border-bottom: 1px solid rgba(158, 206, 106, 0.16);
 }
 
-/* Next Button */
-#custom-enhanced-mpris-next-btn {
-  border-right: 1px dashed #313244;
-  font-size: 20px;
-  margin-top: -1px;
-}
-
-/* Media Info Display */
-#custom-enhanced-mpris-info {
-  padding: 0 12px;
-  color: #cdd6f4;
+#custom-enhanced-mpris-info:not(.custom-enhanced-mpris-hidden) {
+  padding: 4px 6px 4px 12px;
+  color: #c0caf5;
   font-weight: 500;
-  border-right: 1px solid #313244;
 }
 
 #custom-enhanced-mpris-info.paused {
-  color: #a6adc8;
+  color: #c0caf5;
 }
 
-/* Hide elements when no media is playing */
+#custom-enhanced-mpris-progress:not(.custom-enhanced-mpris-hidden) {
+  padding: 4px 10px;
+  font-size: 16px;
+}
+
+#custom-enhanced-mpris-time:not(.custom-enhanced-mpris-hidden) {
+  padding: 4px 12px 4px 4px;
+  color: #787c99;
+}
+
+/* ----- Transport buttons: prev has left divider, next caps the right ----- */
+#custom-enhanced-mpris-prev-btn:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(158, 206, 106, 0.07);
+  border-top: 1px solid rgba(158, 206, 106, 0.16);
+  border-bottom: 1px solid rgba(158, 206, 106, 0.16);
+  border-left: 1px solid rgba(158, 206, 106, 0.16);
+  padding: 4px 6px 4px 10px;
+}
+
+#custom-enhanced-mpris-play-btn:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(158, 206, 106, 0.07);
+  border-top: 1px solid rgba(158, 206, 106, 0.16);
+  border-bottom: 1px solid rgba(158, 206, 106, 0.16);
+  padding: 4px 6px;
+  font-size: 14px;
+}
+
+#custom-enhanced-mpris-next-btn:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(158, 206, 106, 0.07);
+  border-top: 1px solid rgba(158, 206, 106, 0.16);
+  border-right: 1px solid rgba(158, 206, 106, 0.16);
+  border-bottom: 1px solid rgba(158, 206, 106, 0.16);
+  border-radius: 0 10px 10px 0;
+  padding: 4px 10px 4px 6px;
+}
+
+#custom-enhanced-mpris-prev-btn,
+#custom-enhanced-mpris-play-btn,
+#custom-enhanced-mpris-next-btn {
+  color: #787c99;
+  min-width: 16px;
+  transition: color 150ms ease;
+}
+
+#custom-enhanced-mpris-play-btn {
+  color: #9cca69;
+}
+
+#custom-enhanced-mpris-prev-btn:hover,
+#custom-enhanced-mpris-play-btn:hover,
+#custom-enhanced-mpris-next-btn:hover {
+  color: #c0caf5;
+}
+
+/* ----- Hidden state (no player or this module has no data) ----- */
 .custom-enhanced-mpris-hidden {
   opacity: 0;
   min-width: 0;
   padding: 0;
   margin: 0;
   border: none;
+  background-color: transparent;
 }

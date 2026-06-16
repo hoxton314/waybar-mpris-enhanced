@@ -16,6 +16,8 @@ from .components import (
     PlayComponent,
     PlayerIconComponent,
     PrevComponent,
+    ProgressComponent,
+    TimeComponent,
 )
 from .components.base import ComponentArgs
 from .constants import PLAYER_ICONS, STATUS_ICONS
@@ -28,6 +30,8 @@ COMPONENTS = {
     "prev": PrevComponent,
     "play": PlayComponent,
     "next": NextComponent,
+    "progress": ProgressComponent,
+    "time": TimeComponent,
 }
 
 

@@ -23,6 +23,9 @@ echo -e "${BLUE}║       Waybar MPRIS Enhanced - Installation Script          �
 echo -e "${BLUE}╚════════════════════════════════════════════════════════════╝${NC}"
 echo
 
+# Resolve a Python command that can import json5
+PYTHON=""
+
 # Check dependencies
 check_dependencies() {
     local missing=()
@@ -35,8 +38,14 @@ check_dependencies() {
         missing+=("python3")
     fi
 
-    # Check for json5 Python module
-    if ! python3 -c "import json5" &> /dev/null; then
+    # Check for json5 Python module (support plain python3, uv, and pipx)
+    if python3 -c "import json5" &> /dev/null; then
+        PYTHON="python3"
+    elif command -v uv &> /dev/null && uv run --with json5 python3 -c "import json5" &> /dev/null; then
+        PYTHON="uv run --with json5 python3"
+    elif command -v pipx &> /dev/null && pipx run --spec json5 python3 -c "import json5" &> /dev/null; then
+        PYTHON="pipx run --spec json5 python3"
+    else
         missing+=("python3-json5 (pip install json5)")
     fi
 
@@ -214,7 +223,7 @@ add_to_modules_array() {
     fi
 
     # Use Python with json5 to modify the config
-    if python3 << PYTHON
+    if $PYTHON << PYTHON
 import json5
 import sys
 

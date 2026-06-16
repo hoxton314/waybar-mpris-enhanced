@@ -22,12 +22,16 @@ class PlayerInfo:
         title: Title of the currently playing track.
         artist: Artist name of the currently playing track.
         status: Playback status ('playing', 'paused', or 'stopped').
+        position: Current playback position in seconds (0.0 if unknown).
+        length: Total track length in seconds (0.0 if unknown / streaming).
     """
 
     player: str
     title: str
     artist: str
     status: str
+    position: float = 0.0
+    length: float = 0.0
 
 
 def run_playerctl(args: list[str]) -> str | None:
@@ -170,9 +174,23 @@ def get_player_info() -> PlayerInfo | None:
     artist = run_playerctl(["--player", player, "metadata", "--format", "{{artist}}"]) or "Unknown"
     status = run_playerctl(["--player", player, "status"]) or "Stopped"
 
+    position_s = run_playerctl(["--player", player, "position"])
+    try:
+        position = float(position_s) if position_s else 0.0
+    except ValueError:
+        position = 0.0
+
+    length_us = run_playerctl(["--player", player, "metadata", "--format", "{{mpris:length}}"])
+    try:
+        length = float(length_us) / 1_000_000 if length_us else 0.0
+    except ValueError:
+        length = 0.0
+
     return PlayerInfo(
         player=player.lower(),
         title=title,
         artist=artist,
         status=status.lower(),
+        position=position,
+        length=length,
     )

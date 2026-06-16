@@ -2,11 +2,47 @@
   "group/enhanced-mpris": {
     "orientation": "inherit",
     "modules": [
+      "custom/enhanced-mpris-player-icon",
+      "custom/enhanced-mpris-info",
+      "custom/enhanced-mpris-progress",
+      "custom/enhanced-mpris-time",
+      "group/enhanced-mpris-controls"
+    ]
+  },
+
+  "group/enhanced-mpris-controls": {
+    "orientation": "horizontal",
+    "modules": [
       "custom/enhanced-mpris-prev-btn",
       "custom/enhanced-mpris-play-btn",
-      "custom/enhanced-mpris-next-btn",
-      "custom/enhanced-mpris-info"
+      "custom/enhanced-mpris-next-btn"
     ]
+  },
+
+  "custom/enhanced-mpris-player-icon": {
+    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py player-icon",
+    "return-type": "json",
+    "interval": 3
+  },
+
+  "custom/enhanced-mpris-info": {
+    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py info --max-length 24",
+    "return-type": "json",
+    "interval": 3,
+    "max-length": 200,
+    "on-click": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py pick"
+  },
+
+  "custom/enhanced-mpris-progress": {
+    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py progress",
+    "return-type": "json",
+    "interval": 1
+  },
+
+  "custom/enhanced-mpris-time": {
+    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py time",
+    "return-type": "json",
+    "interval": 1
   },
 
   "custom/enhanced-mpris-prev-btn": {
@@ -23,14 +59,6 @@
     "on-click": "bash -c 'playerctl --player=$(~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py select-player) play-pause'"
   },
 
-  "custom/enhanced-mpris-info": {
-    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py info --scroll --max-length 20",
-    "return-type": "json",
-    "interval": 1,
-    "max-length": 35,
-    "on-click": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py pick"
-  },
-
   "custom/enhanced-mpris-next-btn": {
     "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py next",
     "return-type": "json",
@@ -42,11 +70,5 @@
     "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py endash",
     "return-type": "json",
     "interval": 10
-  },
-
-  "custom/enhanced-mpris-player-icon": {
-    "exec": "~/.config/waybar/modules/waybar-mpris-enhanced/mpris_enhanced.py player-icon",
-    "return-type": "json",
-    "interval": 3
   }
 }

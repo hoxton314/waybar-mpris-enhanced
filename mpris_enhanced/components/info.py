@@ -21,31 +21,28 @@ class InfoComponent(Component):
 
     def render(self, info: PlayerInfo | None) -> ComponentOutput:
         if not info:
-            return ComponentOutput(
-                text="",
-                tooltip="No media playing",
-                class_="stopped",
-            )
+            return self.render_hidden()
 
-        player_icon = PLAYER_ICONS.get(info.player, PLAYER_ICONS["default"])
+        combined = f"{info.title}  ·  {info.artist}" if info.artist else info.title
 
         if self.args.scroll:
-            title = get_scrolling_text(
-                info.title,
+            visible = get_scrolling_text(
+                combined,
                 self.args.max_length,
                 self.args.scroll_speed,
             )
         else:
-            title = truncate_text(info.title, self.args.max_length)
+            visible = truncate_text(combined, self.args.max_length)
 
-        # Escape title, artist, and player name for Pango markup
-        escaped_title = escape_pango(title)
-        escaped_artist = escape_pango(info.artist)
+        text = escape_pango(visible).replace(
+            "  ·  ",
+            "  <span color='#565f89'>·</span>  ",
+        )
+
         escaped_player = escape_pango(info.player.title())
         escaped_full_title = escape_pango(info.title)
-
-        text = f"{player_icon}  {escaped_title}"
-        tooltip = f"{player_icon} {escaped_player}: {escaped_artist} - {escaped_full_title}"
+        escaped_full_artist = escape_pango(info.artist)
+        tooltip = f"{escaped_player}: {escaped_full_artist} - {escaped_full_title}"
 
         return ComponentOutput(
             text=text,
@@ -66,11 +63,12 @@ class PlayerIconComponent(Component):
         if not info:
             return self.render_hidden()
 
-        player_icon = PLAYER_ICONS.get(info.player, PLAYER_ICONS["default"])
+        player_key = info.player.split(".")[0]
+        player_icon = PLAYER_ICONS.get(player_key, PLAYER_ICONS["default"])
 
         return ComponentOutput(
             text=player_icon,
-            class_="media-info",
+            class_=f"media-info player-{player_key} {info.status}",
         )
 
 

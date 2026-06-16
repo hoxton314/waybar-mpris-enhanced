@@ -98,8 +98,15 @@ remove_from_config() {
         fi
     fi
 
-    # Check for json5 Python module
-    if ! python3 -c "import json5" &> /dev/null; then
+    # Resolve a Python command that can import json5
+    local PYTHON=""
+    if python3 -c "import json5" &> /dev/null; then
+        PYTHON="python3"
+    elif command -v uv &> /dev/null && uv run --with json5 python3 -c "import json5" &> /dev/null; then
+        PYTHON="uv run --with json5 python3"
+    elif command -v pipx &> /dev/null && pipx run --spec json5 python3 -c "import json5" &> /dev/null; then
+        PYTHON="pipx run --spec json5 python3"
+    else
         echo -e "${RED}Error: python3-json5 is required to modify config${NC}"
         echo "Install it with: pip install json5"
         echo "Or remove module references manually."
@@ -107,7 +114,7 @@ remove_from_config() {
     fi
 
     # Use Python with json5 to modify the config
-    if python3 << PYTHON
+    if $PYTHON << PYTHON
 import json5
 import sys
 
