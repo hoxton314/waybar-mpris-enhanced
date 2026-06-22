@@ -4,7 +4,6 @@ Components for displaying media information including player icons,
 track titles, and separator elements.
 """
 
-from ..constants import PLAYER_ICONS
 from ..playerctl import PlayerInfo
 from ..utils import escape_pango, get_scrolling_text, truncate_text
 from .base import Component, ComponentOutput
@@ -47,7 +46,7 @@ class InfoComponent(Component):
         return ComponentOutput(
             text=text,
             tooltip=tooltip,
-            class_=f"media-info {info.status}",
+            class_=f"media-info source-{info.theme.key} {info.status}",
         )
 
 
@@ -63,12 +62,11 @@ class PlayerIconComponent(Component):
         if not info:
             return self.render_hidden()
 
-        player_key = info.player.split(".")[0]
-        player_icon = PLAYER_ICONS.get(player_key, PLAYER_ICONS["default"])
+        theme = info.theme
 
         return ComponentOutput(
-            text=player_icon,
-            class_=f"media-info player-{player_key} {info.status}",
+            text=theme.icon,
+            class_=f"media-info source-{theme.key} {info.status}",
         )
 
 

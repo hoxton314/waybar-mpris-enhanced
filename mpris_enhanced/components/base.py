@@ -24,14 +24,17 @@ class ComponentOutput:
     class_: str
     tooltip: str | None = None
 
-    def to_dict(self) -> dict[str, str]:
+    def to_dict(self) -> dict[str, object]:
         """Convert to dictionary for JSON output.
 
         Returns:
             Dictionary with 'text', 'class', and optionally 'tooltip' keys
-            for Waybar custom module JSON format.
+            for Waybar custom module JSON format. The class is emitted as a
+            list of tokens: Waybar applies a string "class" as a single GTK
+            style class (spaces included), so multiple classes must be passed
+            as a JSON array for selectors like `.source-spotify` to match.
         """
-        result = {"text": self.text, "class": self.class_}
+        result: dict[str, object] = {"text": self.text, "class": self.class_.split()}
         if self.tooltip is not None:
             result["tooltip"] = self.tooltip
         return result

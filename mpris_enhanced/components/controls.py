@@ -23,7 +23,7 @@ class PrevComponent(Component):
 
         return ComponentOutput(
             text=CONTROL_ICONS["prev"],
-            class_="media-button prev",
+            class_=f"media-button prev source-{info.theme.key}",
         )
 
 
@@ -49,7 +49,7 @@ class PlayComponent(Component):
 
         return ComponentOutput(
             text=status_icon,
-            class_=f"media-button play {info.status}",
+            class_=f"media-button play source-{info.theme.key} {info.status}",
         )
 
 
@@ -67,5 +67,5 @@ class NextComponent(Component):
 
         return ComponentOutput(
             text=CONTROL_ICONS["next"],
-            class_="media-button next",
+            class_=f"media-button next source-{info.theme.key}",
         )

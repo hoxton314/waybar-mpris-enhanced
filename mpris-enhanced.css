@@ -102,12 +102,586 @@
   color: #9cca69;
 }
 
-#custom-enhanced-mpris-prev-btn:hover,
-#custom-enhanced-mpris-play-btn:hover,
-#custom-enhanced-mpris-next-btn:hover {
+#enhanced-mpris #custom-enhanced-mpris-prev-btn:hover,
+#enhanced-mpris #custom-enhanced-mpris-play-btn:hover,
+#enhanced-mpris #custom-enhanced-mpris-next-btn:hover {
   color: #c0caf5;
 }
 
+/* =====================================================================
+ * Per-source accent overrides (generated from mpris_enhanced/theme.py).
+ * Selectors carry the source class + :not(hidden) to outrank base rules.
+ * ===================================================================== */
+
+/* --- amarok --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-amarok:not(.custom-enhanced-mpris-hidden) {
+  background-color: #1d99f3;
+  color: #ffffff;
+  border-color: rgba(29, 153, 243, 0.2);
+}
+#custom-enhanced-mpris-info.source-amarok:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-amarok:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-amarok:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-amarok:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-amarok:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-amarok:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(29, 153, 243, 0.07);
+  border-color: rgba(29, 153, 243, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-amarok {
+  color: #1d99f3;
+}
+
+/* --- amberol --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-amberol:not(.custom-enhanced-mpris-hidden) {
+  background-color: #e066a3;
+  color: #ffffff;
+  border-color: rgba(224, 102, 163, 0.2);
+}
+#custom-enhanced-mpris-info.source-amberol:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-amberol:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-amberol:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-amberol:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-amberol:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-amberol:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(224, 102, 163, 0.07);
+  border-color: rgba(224, 102, 163, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-amberol {
+  color: #e066a3;
+}
+
+/* --- apple-music --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-apple-music:not(.custom-enhanced-mpris-hidden) {
+  background-color: #fc3c44;
+  color: #ffffff;
+  border-color: rgba(252, 60, 68, 0.2);
+}
+#custom-enhanced-mpris-info.source-apple-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-apple-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-apple-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-apple-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-apple-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-apple-music:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(252, 60, 68, 0.07);
+  border-color: rgba(252, 60, 68, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-apple-music {
+  color: #fc3c44;
+}
+
+/* --- audacious --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-audacious:not(.custom-enhanced-mpris-hidden) {
+  background-color: #2271b3;
+  color: #ffffff;
+  border-color: rgba(34, 113, 179, 0.2);
+}
+#custom-enhanced-mpris-info.source-audacious:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-audacious:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-audacious:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-audacious:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-audacious:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-audacious:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(34, 113, 179, 0.07);
+  border-color: rgba(34, 113, 179, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-audacious {
+  color: #2271b3;
+}
+
+/* --- bandcamp --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-bandcamp:not(.custom-enhanced-mpris-hidden) {
+  background-color: #629aa9;
+  color: #ffffff;
+  border-color: rgba(98, 154, 169, 0.2);
+}
+#custom-enhanced-mpris-info.source-bandcamp:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-bandcamp:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-bandcamp:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-bandcamp:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-bandcamp:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-bandcamp:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(98, 154, 169, 0.07);
+  border-color: rgba(98, 154, 169, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-bandcamp {
+  color: #629aa9;
+}
+
+/* --- brave --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-brave:not(.custom-enhanced-mpris-hidden) {
+  background-color: #fb542b;
+  color: #ffffff;
+  border-color: rgba(251, 84, 43, 0.2);
+}
+#custom-enhanced-mpris-info.source-brave:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-brave:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-brave:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-brave:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-brave:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-brave:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(251, 84, 43, 0.07);
+  border-color: rgba(251, 84, 43, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-brave {
+  color: #fb542b;
+}
+
+/* --- celluloid --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-celluloid:not(.custom-enhanced-mpris-hidden) {
+  background-color: #9b6dc0;
+  color: #ffffff;
+  border-color: rgba(155, 109, 192, 0.2);
+}
+#custom-enhanced-mpris-info.source-celluloid:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-celluloid:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-celluloid:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-celluloid:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-celluloid:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-celluloid:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(155, 109, 192, 0.07);
+  border-color: rgba(155, 109, 192, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-celluloid {
+  color: #9b6dc0;
+}
+
+/* --- chrome --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-chrome:not(.custom-enhanced-mpris-hidden) {
+  background-color: #4285f4;
+  color: #ffffff;
+  border-color: rgba(66, 133, 244, 0.2);
+}
+#custom-enhanced-mpris-info.source-chrome:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-chrome:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-chrome:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-chrome:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-chrome:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-chrome:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(66, 133, 244, 0.07);
+  border-color: rgba(66, 133, 244, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-chrome {
+  color: #4285f4;
+}
+
+/* --- clementine --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-clementine:not(.custom-enhanced-mpris-hidden) {
+  background-color: #e23a2e;
+  color: #ffffff;
+  border-color: rgba(226, 58, 46, 0.2);
+}
+#custom-enhanced-mpris-info.source-clementine:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-clementine:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-clementine:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-clementine:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-clementine:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-clementine:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(226, 58, 46, 0.07);
+  border-color: rgba(226, 58, 46, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-clementine {
+  color: #e23a2e;
+}
+
+/* --- deezer --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-deezer:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ef5466;
+  color: #ffffff;
+  border-color: rgba(239, 84, 102, 0.2);
+}
+#custom-enhanced-mpris-info.source-deezer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-deezer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-deezer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-deezer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-deezer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-deezer:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(239, 84, 102, 0.07);
+  border-color: rgba(239, 84, 102, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-deezer {
+  color: #ef5466;
+}
+
+/* --- edge --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-edge:not(.custom-enhanced-mpris-hidden) {
+  background-color: #1f9bde;
+  color: #ffffff;
+  border-color: rgba(31, 155, 222, 0.2);
+}
+#custom-enhanced-mpris-info.source-edge:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-edge:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-edge:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-edge:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-edge:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-edge:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(31, 155, 222, 0.07);
+  border-color: rgba(31, 155, 222, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-edge {
+  color: #1f9bde;
+}
+
+/* --- elisa --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-elisa:not(.custom-enhanced-mpris-hidden) {
+  background-color: #3daee9;
+  color: #ffffff;
+  border-color: rgba(61, 174, 233, 0.2);
+}
+#custom-enhanced-mpris-info.source-elisa:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-elisa:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-elisa:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-elisa:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-elisa:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-elisa:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(61, 174, 233, 0.07);
+  border-color: rgba(61, 174, 233, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-elisa {
+  color: #3daee9;
+}
+
+/* --- firefox --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-firefox:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff7139;
+  color: #1a1b26;
+  border-color: rgba(255, 113, 57, 0.2);
+}
+#custom-enhanced-mpris-info.source-firefox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-firefox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-firefox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-firefox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-firefox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-firefox:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 113, 57, 0.07);
+  border-color: rgba(255, 113, 57, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-firefox {
+  color: #ff7139;
+}
+
+/* --- lollypop --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-lollypop:not(.custom-enhanced-mpris-hidden) {
+  background-color: #9b59b6;
+  color: #ffffff;
+  border-color: rgba(155, 89, 182, 0.2);
+}
+#custom-enhanced-mpris-info.source-lollypop:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-lollypop:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-lollypop:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-lollypop:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-lollypop:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-lollypop:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(155, 89, 182, 0.07);
+  border-color: rgba(155, 89, 182, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-lollypop {
+  color: #9b59b6;
+}
+
+/* --- mpd --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-mpd:not(.custom-enhanced-mpris-hidden) {
+  background-color: #5c9e3c;
+  color: #0b0c10;
+  border-color: rgba(92, 158, 60, 0.2);
+}
+#custom-enhanced-mpris-info.source-mpd:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-mpd:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-mpd:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-mpd:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-mpd:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-mpd:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(92, 158, 60, 0.07);
+  border-color: rgba(92, 158, 60, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-mpd {
+  color: #5c9e3c;
+}
+
+/* --- mpv --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-mpv:not(.custom-enhanced-mpris-hidden) {
+  background-color: #c06bd0;
+  color: #ffffff;
+  border-color: rgba(192, 107, 208, 0.2);
+}
+#custom-enhanced-mpris-info.source-mpv:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-mpv:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-mpv:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-mpv:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-mpv:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-mpv:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(192, 107, 208, 0.07);
+  border-color: rgba(192, 107, 208, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-mpv {
+  color: #c06bd0;
+}
+
+/* --- netflix --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-netflix:not(.custom-enhanced-mpris-hidden) {
+  background-color: #e50914;
+  color: #ffffff;
+  border-color: rgba(229, 9, 20, 0.2);
+}
+#custom-enhanced-mpris-info.source-netflix:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-netflix:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-netflix:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-netflix:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-netflix:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-netflix:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(229, 9, 20, 0.07);
+  border-color: rgba(229, 9, 20, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-netflix {
+  color: #e50914;
+}
+
+/* --- opera --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-opera:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff1b2d;
+  color: #ffffff;
+  border-color: rgba(255, 27, 45, 0.2);
+}
+#custom-enhanced-mpris-info.source-opera:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-opera:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-opera:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-opera:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-opera:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-opera:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 27, 45, 0.07);
+  border-color: rgba(255, 27, 45, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-opera {
+  color: #ff1b2d;
+}
+
+/* --- rhythmbox --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-rhythmbox:not(.custom-enhanced-mpris-hidden) {
+  background-color: #e25b5b;
+  color: #ffffff;
+  border-color: rgba(226, 91, 91, 0.2);
+}
+#custom-enhanced-mpris-info.source-rhythmbox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-rhythmbox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-rhythmbox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-rhythmbox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-rhythmbox:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-rhythmbox:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(226, 91, 91, 0.07);
+  border-color: rgba(226, 91, 91, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-rhythmbox {
+  color: #e25b5b;
+}
+
+/* --- smplayer --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-smplayer:not(.custom-enhanced-mpris-hidden) {
+  background-color: #3a7fd5;
+  color: #ffffff;
+  border-color: rgba(58, 127, 213, 0.2);
+}
+#custom-enhanced-mpris-info.source-smplayer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-smplayer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-smplayer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-smplayer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-smplayer:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-smplayer:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(58, 127, 213, 0.07);
+  border-color: rgba(58, 127, 213, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-smplayer {
+  color: #3a7fd5;
+}
+
+/* --- soundcloud --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-soundcloud:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff5500;
+  color: #ffffff;
+  border-color: rgba(255, 85, 0, 0.2);
+}
+#custom-enhanced-mpris-info.source-soundcloud:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-soundcloud:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-soundcloud:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-soundcloud:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-soundcloud:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-soundcloud:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 85, 0, 0.07);
+  border-color: rgba(255, 85, 0, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-soundcloud {
+  color: #ff5500;
+}
+
+/* --- spotify --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-spotify:not(.custom-enhanced-mpris-hidden) {
+  background-color: #1db954;
+  color: #0b0c10;
+  border-color: rgba(29, 185, 84, 0.2);
+}
+#custom-enhanced-mpris-info.source-spotify:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-spotify:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-spotify:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-spotify:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-spotify:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-spotify:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(29, 185, 84, 0.07);
+  border-color: rgba(29, 185, 84, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-spotify {
+  color: #1db954;
+}
+
+/* --- strawberry --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-strawberry:not(.custom-enhanced-mpris-hidden) {
+  background-color: #cb2d3e;
+  color: #ffffff;
+  border-color: rgba(203, 45, 62, 0.2);
+}
+#custom-enhanced-mpris-info.source-strawberry:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-strawberry:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-strawberry:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-strawberry:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-strawberry:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-strawberry:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(203, 45, 62, 0.07);
+  border-color: rgba(203, 45, 62, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-strawberry {
+  color: #cb2d3e;
+}
+
+/* --- tidal --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-tidal:not(.custom-enhanced-mpris-hidden) {
+  background-color: #00d9ff;
+  color: #0b0c10;
+  border-color: rgba(0, 217, 255, 0.2);
+}
+#custom-enhanced-mpris-info.source-tidal:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-tidal:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-tidal:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-tidal:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-tidal:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-tidal:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(0, 217, 255, 0.07);
+  border-color: rgba(0, 217, 255, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-tidal {
+  color: #00d9ff;
+}
+
+/* --- totem --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-totem:not(.custom-enhanced-mpris-hidden) {
+  background-color: #3a7fd5;
+  color: #ffffff;
+  border-color: rgba(58, 127, 213, 0.2);
+}
+#custom-enhanced-mpris-info.source-totem:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-totem:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-totem:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-totem:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-totem:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-totem:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(58, 127, 213, 0.07);
+  border-color: rgba(58, 127, 213, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-totem {
+  color: #3a7fd5;
+}
+
+/* --- twitch --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-twitch:not(.custom-enhanced-mpris-hidden) {
+  background-color: #9146ff;
+  color: #ffffff;
+  border-color: rgba(145, 70, 255, 0.2);
+}
+#custom-enhanced-mpris-info.source-twitch:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-twitch:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-twitch:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-twitch:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-twitch:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-twitch:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(145, 70, 255, 0.07);
+  border-color: rgba(145, 70, 255, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-twitch {
+  color: #9146ff;
+}
+
+/* --- vivaldi --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-vivaldi:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ef3939;
+  color: #ffffff;
+  border-color: rgba(239, 57, 57, 0.2);
+}
+#custom-enhanced-mpris-info.source-vivaldi:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-vivaldi:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-vivaldi:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-vivaldi:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-vivaldi:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-vivaldi:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(239, 57, 57, 0.07);
+  border-color: rgba(239, 57, 57, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-vivaldi {
+  color: #ef3939;
+}
+
+/* --- vlc --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-vlc:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff8800;
+  color: #1a1b26;
+  border-color: rgba(255, 136, 0, 0.2);
+}
+#custom-enhanced-mpris-info.source-vlc:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-vlc:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-vlc:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-vlc:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-vlc:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-vlc:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 136, 0, 0.07);
+  border-color: rgba(255, 136, 0, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-vlc {
+  color: #ff8800;
+}
+
+/* --- youtube --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-youtube:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff0000;
+  color: #ffffff;
+  border-color: rgba(255, 0, 0, 0.2);
+}
+#custom-enhanced-mpris-info.source-youtube:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-youtube:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-youtube:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-youtube:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-youtube:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-youtube:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 0, 0, 0.07);
+  border-color: rgba(255, 0, 0, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-youtube {
+  color: #ff0000;
+}
+
+/* --- youtube-music --- */
+#enhanced-mpris #custom-enhanced-mpris-player-icon.source-youtube-music:not(.custom-enhanced-mpris-hidden) {
+  background-color: #ff0000;
+  color: #ffffff;
+  border-color: rgba(255, 0, 0, 0.2);
+}
+#custom-enhanced-mpris-info.source-youtube-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-progress.source-youtube-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-time.source-youtube-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-prev-btn.source-youtube-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-play-btn.source-youtube-music:not(.custom-enhanced-mpris-hidden),
+#custom-enhanced-mpris-next-btn.source-youtube-music:not(.custom-enhanced-mpris-hidden) {
+  background-color: rgba(255, 0, 0, 0.07);
+  border-color: rgba(255, 0, 0, 0.16);
+}
+#custom-enhanced-mpris-play-btn.source-youtube-music {
+  color: #ff0000;
+}
 /* ----- Hidden state (no player or this module has no data) ----- */
 .custom-enhanced-mpris-hidden {
   opacity: 0;

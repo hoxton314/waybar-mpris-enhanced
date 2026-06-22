@@ -20,8 +20,15 @@ from .components import (
     TimeComponent,
 )
 from .components.base import ComponentArgs
-from .constants import PLAYER_ICONS, STATUS_ICONS
-from .playerctl import get_all_players, get_player_info, pin_player, run_playerctl, select_best_player
+from .constants import STATUS_ICONS
+from .playerctl import (
+    get_all_players,
+    get_player_info,
+    pin_player,
+    run_playerctl,
+    select_best_player,
+)
+from .theme import resolve_theme
 
 COMPONENTS = {
     "info": InfoComponent,
@@ -88,7 +95,8 @@ def _run_picker() -> None:
     current = select_best_player()
     entries = []
     for player, status in players:
-        player_icon = PLAYER_ICONS.get(player.lower().split(".")[0], PLAYER_ICONS["default"])
+        url = run_playerctl(["--player", player, "metadata", "xesam:url"]) or None
+        player_icon = resolve_theme(player, url).icon
         status_icon = STATUS_ICONS.get(status, STATUS_ICONS["default"])
         title = run_playerctl(["--player", player, "metadata", "--format", "{{title}}"]) or "Unknown"
         artist = run_playerctl(["--player", player, "metadata", "--format", "{{artist}}"]) or ""

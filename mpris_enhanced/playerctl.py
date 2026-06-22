@@ -8,7 +8,9 @@ __all__ = ["PlayerInfo", "run_playerctl", "select_best_player", "get_player_info
 
 import os
 import subprocess
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+
+from .theme import DEFAULT_THEME, SourceTheme, resolve_theme
 
 _PIN_FILE = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "waybar-mpris-pinned")
 
@@ -24,6 +26,9 @@ class PlayerInfo:
         status: Playback status ('playing', 'paused', or 'stopped').
         position: Current playback position in seconds (0.0 if unknown).
         length: Total track length in seconds (0.0 if unknown / streaming).
+        url: The track's xesam:url if exposed (used for website detection),
+            else None. Chromium-based browsers do not expose this.
+        theme: Resolved accent/icon theme for the detected source.
     """
 
     player: str
@@ -32,6 +37,8 @@ class PlayerInfo:
     status: str
     position: float = 0.0
     length: float = 0.0
+    url: str | None = None
+    theme: SourceTheme = field(default=DEFAULT_THEME)
 
 
 def run_playerctl(args: list[str]) -> str | None:
@@ -186,6 +193,8 @@ def get_player_info() -> PlayerInfo | None:
     except ValueError:
         length = 0.0
 
+    url = run_playerctl(["--player", player, "metadata", "xesam:url"]) or None
+
     return PlayerInfo(
         player=player.lower(),
         title=title,
@@ -193,4 +202,6 @@ def get_player_info() -> PlayerInfo | None:
         status=status.lower(),
         position=position,
         length=length,
+        url=url,
+        theme=resolve_theme(player, url),
     )
